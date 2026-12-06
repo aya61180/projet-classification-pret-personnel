@@ -1,0 +1,5 @@
+.venv
+data
+notebooks
+images
+__pycache__
